@@ -14,7 +14,7 @@ A plugin with two parts: the connection to Hulahoop's MCP endpoint (`.mcp.json`)
 2. Install the plugin:
 
    ```sh
-   claude plugin marketplace add theskilllab/hulahoop-extensions
+   claude plugin marketplace add hjkl-io/hulahoop-extensions
    claude plugin install hulahoop@hulahoop-extensions
    ```
 

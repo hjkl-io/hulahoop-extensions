@@ -15,7 +15,7 @@ Pi connects to MCP servers itself, so there is no extension code. The repository
 
    ```sh
    pi mcp add hulahoop --url "$HULAHOOP_MCP_URL" --bearer-token-env-var HULAHOOP_MCP_TOKEN
-   pi install git:github.com/theskilllab/hulahoop-extensions
+   pi install git:github.com/hjkl-io/hulahoop-extensions
    ```
 
    The first command stores the address and the variable's name, not the token.

@@ -2,10 +2,10 @@
   "name": "hulahoop",
   "version": "0.1.0",
   "description": "Connects Claude Code to Hulahoop's MCP endpoint and adds the guidance for using its tools.",
-  "homepage": "https://github.com/theskilllab/hulahoop-extensions",
-  "repository": "https://github.com/theskilllab/hulahoop-extensions",
+  "homepage": "https://github.com/hjkl-io/hulahoop-extensions",
+  "repository": "https://github.com/hjkl-io/hulahoop-extensions",
   "author": {
-    "name": "theskilllab"
+    "name": "hjkl-io"
   },
   "license": "MIT"
 }
