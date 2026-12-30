@@ -1,6 +1,6 @@
 # hulahoop-extensions
 
-Settings and guidance that connect a coding agent to [Hulahoop](https://github.com/theskilllab/hulahoop) through its MCP endpoint.
+Settings and guidance that connect a coding agent to [Hulahoop](https://github.com/hjkl-io/hulahoop) through its MCP endpoint.
 
 Pi, Claude Code and Maki all speak MCP themselves, so there is no bridge code here. Each harness gets two things:
 
@@ -22,7 +22,7 @@ The same settings serve both. The token decides which tools the agent gets.
 
 ## Status
 
-Written against contract version 1 of Hulahoop's MCP endpoint ([`docs/MCP.md`](https://github.com/theskilllab/hulahoop/blob/main/docs/MCP.md)). The settings have not yet been tried from each harness against a running server.
+Written against contract version 1 of Hulahoop's MCP endpoint ([`docs/MCP.md`](https://github.com/hjkl-io/hulahoop/blob/main/docs/MCP.md)). The settings have not yet been tried from each harness against a running server.
 
 ## Layout
 

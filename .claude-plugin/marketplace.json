@@ -2,7 +2,7 @@
   "name": "hulahoop-extensions",
   "description": "Hulahoop's extensions for coding agents.",
   "owner": {
-    "name": "theskilllab"
+    "name": "hjkl-io"
   },
   "plugins": [
     {

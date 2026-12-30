@@ -2,7 +2,7 @@
 
 Everything in this repository depends only on what is written here. Nothing imports or copies code from Hulahoop.
 
-This is a summary of **contract version 1**. The full reference, with every argument and result, is [`docs/MCP.md`](https://github.com/theskilllab/hulahoop/blob/main/docs/MCP.md) in Hulahoop; when the two disagree, that file is right.
+This is a summary of **contract version 1**. The full reference, with every argument and result, is [`docs/MCP.md`](https://github.com/hjkl-io/hulahoop/blob/main/docs/MCP.md) in Hulahoop; when the two disagree, that file is right.
 
 ## Connection
 
