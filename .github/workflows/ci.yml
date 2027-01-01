@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,3 +22,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: check
         run: bash scripts/check.sh
+
+  # Fails when Hulahoop documents a tool scripts/tools.txt lacks, or the reverse.
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: hjkl-io/hulahoop
+          path: hulahoop
+      - name: compare the list with docs/MCP.md
+        run: python3 scripts/check_tools.py --mcp hulahoop/docs/MCP.md --server-skill hulahoop/crates/server/skills/hulahoop.md
