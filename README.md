@@ -39,4 +39,6 @@ One version covers everything in the repository. A release notes the Hulahoop ve
 
 `just test` validates every settings file and that the two skill copies match. `nix develop` gives a shell with everything it needs.
 
+`scripts/tools.txt` lists the tools the contract and the skill must name. `python3 scripts/check_tools.py --mcp <hulahoop>/docs/MCP.md` compares that list with Hulahoop's own (add `--write` to refresh it); CI does this in its `drift` job.
+
 The repository follows Hulahoop's repository contract (`flake.nix`, and a `justfile` with `setup` and `test`), so Hulahoop's own agents can work in it.
